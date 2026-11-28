@@ -7,7 +7,7 @@ token storage and decides when to sync.
 Garmin publishes no API for these endpoints: they change, get rate-limited or blocked without
 notice. Every decision favours **ease of repair** over completeness.
 
-Open questions and next steps: `TODO.md`.
+Open questions and next steps: the `todo` issues on GitHub.
 
 ## Reference
 
