@@ -1,12 +1,12 @@
 ---
-name: To do
-about: Open question or next step
-title: "To do — "
+name: À faire
+about: Prochaine étape ou reste à faire concret
+title: "À faire — "
 labels: todo
 ---
 
-## What
+## Quoi
 
-## How
+## Comment
 
 - [ ]
