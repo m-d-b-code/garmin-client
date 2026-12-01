@@ -1,7 +1,7 @@
 ---
 name: À faire
 about: Prochaine étape ou reste à faire concret
-title: 'À faire — '
+title: "À faire — "
 labels: todo
 ---
 

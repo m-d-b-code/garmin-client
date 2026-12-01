@@ -1,7 +1,7 @@
 ---
 name: Lot
 about: Lot décidé, livrable seul (typecheck, tests et build verts, déployable)
-title: 'Lot — '
+title: "Lot — "
 labels: lot
 ---
 
