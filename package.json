@@ -9,7 +9,7 @@
     "type": "git",
     "url": "git+https://github.com/m-d-b-code/garmin-client.git"
   },
-  "packageManager": "pnpm@12.4.1",
+  "packageManager": "pnpm@12.10.0",
   "engines": {
     "node": ">=26"
   },
